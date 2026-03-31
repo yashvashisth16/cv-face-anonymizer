@@ -1,7 +1,7 @@
 # Command-Line Face Anonymizer
 
 ## Overview
-This is a headless, Command-Line Interface (CLI) Computer Vision tool that automatically detects and blurs faces in images to preserve privacy. It uses OpenCV and Google's Mediapipe.
+This is a headless, Command-Line Interface (CLI) Computer Vision tool that automatically detects and blurs faces in images to preserve privacy. It uses OpenCV's Haar Cascade classifier.
 
 ## Setup Instructions
 1. Ensure Python 3.8+ is installed.
